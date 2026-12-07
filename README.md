@@ -4,6 +4,20 @@ A small Flutter app for collecting structured bug reports on a device: who repor
 
 Built as a take-home assignment. The write-up on design choices, challenges and what I'd do next is in [DESIGN.md](DESIGN.md), with a shorter version as a PDF in [docs/Fieldnote_Design_Notes.pdf](docs/Fieldnote_Design_Notes.pdf).
 
+## Demo
+
+<p align="center">
+  <img src="docs/demo.gif" width="280" alt="Fieldnote demo: filling in a report, attaching a photo, submitting, then exporting the CSV from the owner console">
+</p>
+
+A full report from start to finish, then a CSV export from the owner console. The GIF is sped up; the full-quality recording is [fieldnote-demo.mp4](https://github.com/Amrut-03/remoteWard-assignment/releases/download/v1.0.0/fieldnote-demo.mp4) (70 s, on the release page). The screen-lock prompt before the export doesn't appear in the video because Android blocks screen capture on it, and the owner's name and email are blurred.
+
+| Sign in | Reporter details | Bug description | Media |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/1-login.jpg" width="200" alt="Google sign-in screen"> | <img src="docs/screenshots/2-details.jpg" width="200" alt="Reporter details step"> | <img src="docs/screenshots/3-issue.jpg" width="200" alt="Bug description step"> | <img src="docs/screenshots/4-media.jpg" width="200" alt="Media step with one attached photo"> |
+| **Thank you** | **Owner console** | **Export ready** | |
+| <img src="docs/screenshots/5-thanks.jpg" width="200" alt="Thank-you screen with reference number and countdown"> | <img src="docs/screenshots/6-console.jpg" width="200" alt="Owner console with stats and recent reports"> | <img src="docs/screenshots/7-export.jpg" width="200" alt="Export ready sheet showing the CSV path in Downloads"> | |
+
 ## What it does
 
 | Step | Screen | Notes |
@@ -58,7 +72,7 @@ Each feature is split into `domain` (entities and repository contracts), `data` 
 
 ## Try it
 
-A signed APK is attached to the [latest release](https://github.com/Amrut-03/remoteWard-assignment/releases/latest). `app-arm64-v8a-release.apk` works on almost any phone from the last several years; the universal APK covers everything else. It needs Android 10 or newer.
+A signed APK is attached to the [latest release](https://github.com/Amrut-03/remoteWard-assignment/releases/latest). `fieldnote-1.0.0-arm64-v8a.apk` works on almost any phone from the last several years; the universal APK covers everything else. It needs Android 10 or newer.
 
 The first Google account you sign in with becomes the device owner. Export needs a screen lock (PIN, pattern or fingerprint) on the phone.
 
