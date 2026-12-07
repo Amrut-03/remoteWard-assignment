@@ -56,6 +56,12 @@ lib/
 
 Each feature is split into `domain` (entities and repository contracts), `data` (implementations) and `presentation` (bloc, pages and widgets). The UI only talks to blocs, and blocs only talk to repository interfaces.
 
+## Try it
+
+A signed APK is attached to the [latest release](https://github.com/Amrut-03/remoteWard-assignment/releases/latest). `app-arm64-v8a-release.apk` works on almost any phone from the last several years; the universal APK covers everything else. It needs Android 10 or newer.
+
+The first Google account you sign in with becomes the device owner. Export needs a screen lock (PIN, pattern or fingerprint) on the phone.
+
 ## Running it
 
 Requirements: Flutter 3.47+ (Dart 3.13+), and Android 10 (API 29) or newer.
@@ -84,7 +90,24 @@ flutter run
 
 Optional: `--dart-define=THANK_YOU_SECONDS=10` changes the thank-you redirect delay (the default is 6).
 
-### 3. Test
+### 3. Release build
+
+Release builds are signed with the upload key described in `android/key.properties` (not committed):
+
+```properties
+storePassword=...
+keyPassword=...
+keyAlias=upload
+storeFile=/absolute/path/to/upload.jks
+```
+
+Add that key's SHA-1 to the Firebase Android app as well, or Google sign-in will fail in release. Without `key.properties`, release builds fall back to the debug key so the project still builds anywhere.
+
+```bash
+flutter build apk --release --split-per-abi
+```
+
+### 4. Test
 
 ```bash
 flutter analyze lib test
