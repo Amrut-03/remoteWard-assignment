@@ -2,7 +2,7 @@
 
 A small Flutter app for collecting structured bug reports on a device: who reported it, what broke, on which device, with photos or screen recordings attached. Everything stays on the phone in an encrypted database. The device owner can export it all to a CSV in Downloads after a fingerprint or screen-lock check.
 
-Built as a take-home assignment. The write-up on design choices, trade-offs and what I'd do next is in [DESIGN.md](DESIGN.md).
+Built as a take-home assignment. The write-up on design choices, challenges and what I'd do next is in [DESIGN.md](DESIGN.md), with a shorter version as a PDF in [docs/Fieldnote_Design_Notes.pdf](docs/Fieldnote_Design_Notes.pdf).
 
 ## What it does
 
